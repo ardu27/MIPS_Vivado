@@ -1,0 +1,9 @@
++====================+===================+=========================+
+| Launch Setup Clock | Launch Hold Clock | Pin                     |
++====================+===================+=========================+
+| sys_clk_pin        | sys_clk_pin       | inst_IF/valReg_reg[5]/D |
+| sys_clk_pin        | sys_clk_pin       | inst_IF/valReg_reg[3]/D |
+| sys_clk_pin        | sys_clk_pin       | inst_IF/valReg_reg[2]/D |
+| sys_clk_pin        | sys_clk_pin       | inst_IF/valReg_reg[1]/D |
+| sys_clk_pin        | sys_clk_pin       | inst_IF/valReg_reg[0]/D |
++--------------------+-------------------+-------------------------+

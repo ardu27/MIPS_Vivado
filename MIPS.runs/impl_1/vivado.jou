@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Thu Nov 27 03:18:23 2025
+# Process ID: 14868
+# Current directory: C:/AC/MIPS/MIPS.runs/impl_1
+# Command line: vivado.exe -log test_env.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source test_env.tcl -notrace
+# Log file: C:/AC/MIPS/MIPS.runs/impl_1/test_env.vdi
+# Journal file: C:/AC/MIPS/MIPS.runs/impl_1\vivado.jou
+# Running On        :DESKTOP-TKEOE19
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :26100
+# Processor Detail  :12th Gen Intel(R) Core(TM) i7-12700H
+# CPU Frequency     :2688 MHz
+# CPU Physical cores:14
+# CPU Logical cores :20
+# Host memory       :16855 MB
+# Swap memory       :4563 MB
+# Total Virtual     :21419 MB
+# Available Virtual :7275 MB
+#-----------------------------------------------------------
+source test_env.tcl -notrace
